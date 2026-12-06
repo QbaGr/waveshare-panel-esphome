@@ -69,6 +69,7 @@ Salon, kuchnia, sypialnia, przedpokój, łazienka, toaleta, piętro, pokój dzie
 - **12 lis** – Kiosk Gold (widok `ramka`): godzina i pogoda stały na tablecie, choć w HA były aktualne (`sensor.kafel_zegar`, `weather.forecast_dom`) – zawieszona przeglądarka (wolne RAM ~450 MB), restart przeglądarki Fully (`button.rk3566_uruchom_ponownie_przegladarke`).
 - **12 lis** – prośba: Zgemma .84 bukiet „iptv2” + VOD pod niebieskim + seriale – z chmury niewykonalne (brak dostępu do plików HA i LAN), do zrobienia w sesji lokalnej.
 - **19 lis** – przycisk ganek + przedpokój: światło przedpokój 1 (ZHA) gubiło polecenie wyłączenia, więc ganek gasł, a przedpokój zostawał zapalony. Nowy skrypt `script.ganek_przedpokoj_ustaw` (stan on/off dla obu świateł, do 4 prób co 3 s) – używają go `script.ganek_przycisk_reczny` i `script.ganek_przedpokoj_2x_przelacz`. Gaszenie po ruchu w przedpokoju: 5 min do 20:30, od 20:30 1 min (zmienione 19 lis).
+- **6 gru** – Łazienka dół: tryb świąteczny – `input_boolean.lazienka_dol_tryb_swiateczny` (włączony od 6 gru): zamiast 500 Hitów/Ballad gra playlista Spotify „Świąteczne Piosenki 2026” (`2rBMa7qGqh9RnjsOuy4L2x`) w tych samych godzinach; podpięte w 4 automatyzacjach dołu (Spotify harmonogram, Music Assistant, wznów w ciągu dnia, wznów po restarcie HA). Góra kopiuje to, co gra na dole. Wyłączenie po świętach = wyłączyć ten przełącznik.
 
 ## To repozytorium
 - `panel.yaml` – konfiguracja ESPHome panelu Waveshare.
